@@ -69,6 +69,12 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | BGPT | Scientific Research | `https://bgpt.pro/mcp/sse` | Open / API Key | [BGPT](https://bgpt.pro/mcp) |
 | Box | Document Management | `https://mcp.box.com` | OAuth2.1 🔐| [Box](https://box.com) |
 | Buildkite | Software Development | `https://mcp.buildkite.com/mcp` | OAuth2.1 | [Buildkite](https://buildkite.com) |
+| Caliber Foundry Email Deliverability & DMARC | Security | `https://caliberfoundry--email-deliverability-dmarc-ssl-mcp.apify.actor/mcp` | API Key | [Caliber Foundry](https://apify.com/caliberfoundry/email-deliverability-dmarc-ssl-mcp) |
+| Caliber Foundry MCP OAuth 2.1 Auditor | Security | `https://caliberfoundry--mcp-oauth-security-auditor.apify.actor/mcp` | API Key | [Caliber Foundry](https://apify.com/caliberfoundry/mcp-oauth-security-auditor) |
+| Caliber Foundry SEC EDGAR & Form 4 Intel | Finance | `https://caliberfoundry--sec-edgar-filings-insider-mcp.apify.actor/mcp` | API Key | [Caliber Foundry](https://apify.com/caliberfoundry/sec-edgar-filings-insider-mcp) |
+| Caliber Foundry Shopify & WooCommerce Intel | E-Commerce | `https://caliberfoundry--shopify-woocommerce-store-intel-mcp.apify.actor/mcp` | API Key | [Caliber Foundry](https://apify.com/caliberfoundry/shopify-woocommerce-store-intel-mcp) |
+| Caliber Foundry Technical SEO & llms.txt Auditor | SEO & Web | `https://caliberfoundry--technical-seo-geo-llms-auditor-mcp.apify.actor/mcp` | API Key | [Caliber Foundry](https://apify.com/caliberfoundry/technical-seo-geo-llms-auditor-mcp) |
+| Caliber Foundry WordPress Supply-Chain Risk Gate | Security | `https://caliberfoundry--wordpress-supply-chain-risk-gate.apify.actor/mcp` | API Key | [Caliber Foundry](https://apify.com/caliberfoundry/wordpress-supply-chain-risk-gate) |
 | Calendly | Scheduling | `https://mcp.calendly.com` | OAuth2.1 | [Calendly](https://calendly.com) |
 | Canva | Design | `https://mcp.canva.com/mcp` | OAuth2.1 | [Canva](https://canva.com) |
 | Carbon Voice | Productivity | `https://mcp.carbonvoice.app` | OAuth2.1 | [Carbon Voice](https://getcarbon.app) |
